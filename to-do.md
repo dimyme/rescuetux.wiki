@@ -4,4 +4,5 @@
 1. DISA autostart bull
 1. .pot xlat
 1. perl de DE aptget
-1. grub customizer, grub-install, coreboot?  boxes wos geöjt
+1. grub customizer, grub-install, coreboot?  
+1. boxes wos geöjt: share subdirs, I/O
