@@ -1,6 +1,6 @@
-etc skeleton
-.pot xlat
-perl de DE aptget
-DISA autostart bull
-.mozilla
-self hosted build system launcher RAM / boxes snapshots
+1. etc skeleton
+1. .pot xlat
+1. perl de DE aptget
+1. DISA autostart bull
+1. .mozilla
+1. self hosted build system launcher RAM / boxes snapshots
