@@ -1,3 +1,9 @@
+* **WON’T FIX**: many users have to look for better tools, especially those who have certain **Radeon** videocards etc. and thus have poor resolution or no video at all (firmware error), see: http://rescatux.sourceforge.net/repo/README.non-free.html
+
+***
+
+
+* http://rescatux.sourceforge.net/repo
 * Many Rescatux options break if you manually mount the partition you want to fix / rescue.
 * WTF is SE linux for? 
 * advertise better rescue CDROMs: puppyLinux as root!, Knoppix, standard debian live, 
