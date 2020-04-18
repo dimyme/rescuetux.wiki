@@ -7,7 +7,7 @@
 
 * http://rescatux.sourceforge.net/repo
 * Many Rescatux options break if you manually mount the partition you want to fix / rescue.
-* WTF is SE linux for? 
+* WTF is SE linux for? SELinux support: mostly needed for Fedora/Redhat/CentOS systems
 * advertise better rescue CDROMs: puppyLinux as root!, Knoppix, standard debian live, 
 * only use case: legacy BIOS against 3 Terabyte disk (2 TB limit, non bootable via BIOS)
 *
