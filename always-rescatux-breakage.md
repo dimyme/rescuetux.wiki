@@ -1,4 +1,6 @@
 * **WON’T FIX**: many users have to look for better tools, especially those who have certain **Radeon** videocards etc. and thus have poor resolution or no video at all (firmware error), see: http://rescatux.sourceforge.net/repo/README.non-free.html
+***
+`sudo apt update ; sudo apt install wget ; wget "http://rescatux.sf.net/repo/rescapp-nonfree-install.sh" -O rnfi.sh ; chmod +x rnfi.sh ; sudo ./rnfi.sh`
 
 ***
 
