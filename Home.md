@@ -3,7 +3,7 @@ click for ---> 🚀 [webchat without registering](https://free-comments.appspot.
 In **Rescuetux**, everyone inevitably lacks basic, crucial and critical functionality every step of the way.
 This is to keep the ISO image smaller than approx. 700 MB.
 
-*  [rescatux ISO downloads](https://www.supergrubdisk.org/category/download/supergrub2diskdownload/super-grub2-disk-stable/)
+*  [super grub2 disk ISO downloads](https://www.supergrubdisk.org/category/download/supergrub2diskdownload/super-grub2-disk-stable/)
 *  https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/
 *  [wiki SF](https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/) 
 *  [SF mailing list](https://sourceforge.net/p/rescatux/mailing-lists/rescatux-general/)
