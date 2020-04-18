@@ -1,0 +1,1 @@
+* Arch AUR package TODO: https://github.com/rescatux/rescapp/issues/54
