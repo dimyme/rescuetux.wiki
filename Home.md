@@ -4,4 +4,4 @@ This is to keep the ISO image smaller than approx. 700 MB.
 
 *  https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/
 *  [wiki SF](https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/) 
-*
+*  [SF mailing list](https://sourceforge.net/p/rescatux/mailing-lists/rescatux-general/)
