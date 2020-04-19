@@ -10,4 +10,4 @@ This is to keep the ISO image smaller than approx. 700 MB.
 *  https://github.com/rescatux/rescatux/issues/108#issuecomment-616234346
 *  RSS https://linuxtracker.org/rss_torrents.php?feed=dl&cat[]=2114&pid=e80edf2a75700dcaf57c9b36ba057a7f
 *  RSS https://linuxtracker.org/rss_torrents.php?cat[]=2114&pid=e80edf2a75700dcaf57c9b36ba057a7f
-*  non-free firmware e.g. for VGA
+*  non-free firmware issue e.g. for VGA; http://rescatux.sourceforge.net/repo/README.non-free.html
