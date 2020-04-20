@@ -4,6 +4,7 @@ In **Rescuetux**, everyone inevitably lacks basic, crucial and critical function
 This is to keep the ISO image smaller than approx. 700 MB.
 
 *  [super grub2 disk ISO downloads](https://www.supergrubdisk.org/category/download/supergrub2diskdownload/super-grub2-disk-stable/)
+*  [torrents](https://linuxtracker.org/index.php?page=torrents&category=2114)
 *  https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/
 *  [wiki SF](https://sourceforge.net/p/rescapp-arch-linux/wiki/Home/) 
 *  [SF mailing list](https://sourceforge.net/p/rescatux/mailing-lists/rescatux-general/)
